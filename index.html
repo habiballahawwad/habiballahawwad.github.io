@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>*{box-sizing:border-box}body{margin:0}</style>
+<title>Habiballah Awwad</title>
+<meta name="claude:search" content="Portfolio of Habiballah Awwad, a backend developer working in C# and .NET. It covers a profile, internship experience, projects, skills, education and a LinkedIn link, laid out as API endpoints.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one column; each section is labelled by the endpoint that would return it */
+:root{--bg:#f6f8fb;--panel:#fff;--fg:#151c2c;--muted:#56617a;--line:#d8dfec;--accent:#2f55d4;--ok:#137a55;
+--head:'Space Grotesk',system-ui,sans-serif;--body:Inter,system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1420;--panel:#171e2e;--fg:#e7ecf7;--muted:#9aa6c0;--line:#2a344b;--accent:#8ea8ff;--ok:#5fd3a4;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1420;--panel:#171e2e;--fg:#e7ecf7;--muted:#9aa6c0;--line:#2a344b;--accent:#8ea8ff;--ok:#5fd3a4;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--body)}
+main{max-width:760px;margin:0 auto;padding-block:56px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1{font:700 clamp(2.2rem,8vw,3.6rem)/1.05 var(--head);margin:0 0 8px;letter-spacing:-.02em}
+h2{font:500 1.35rem var(--head);margin:0 0 14px}
+.role{color:var(--muted);font-size:1.15rem;margin:0 0 24px}
+.ep{font:600 .8rem var(--mono);color:var(--accent);display:block;margin-bottom:6px}
+.ep b{color:var(--ok);margin-right:8px}
+section{border-top:1px solid var(--line);padding-block:32px}
+p{margin:0;max-width:62ch}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+li{font:400 .9rem var(--mono);border:1px solid var(--line);background:var(--panel);padding:6px 12px;border-radius:4px}
+.links{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+a.btn,button{font:600 .95rem var(--body);padding:10px 18px;border-radius:6px;border:1px solid var(--accent);cursor:pointer;text-decoration:none}
+a.btn{background:var(--accent);color:var(--bg)}
+button{background:transparent;color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.url{font:400 .85rem var(--mono);color:var(--muted);overflow-wrap:anywhere;margin-top:12px}
+header{padding-bottom:40px}
+h3{font:700 1.05rem var(--head);margin:22px 0 6px}
+h3 small{font:400 .75rem var(--mono);color:var(--ok);margin-left:8px}
+dl{margin:12px 0}
+dt{font:600 .85rem var(--mono);margin-top:10px}
+dd{margin:0;color:var(--muted)}
+/* colour and motion */
+:root{--c1:#5b3df5;--c2:#d6246e;--c3:#c2540a;--c4:#087f6b;--c5:#0b6fc2}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--c1:#a895ff;--c2:#ff74ad;--c3:#ffac5c;--c4:#4fe0bd;--c5:#62c4ff}}
+:root[data-theme="dark"]{--c1:#a895ff;--c2:#ff74ad;--c3:#ffac5c;--c4:#4fe0bd;--c5:#62c4ff}
+body{overflow-x:hidden}
+.blob{position:fixed;width:46vmax;height:46vmax;border-radius:50%;filter:blur(70px);opacity:.22;z-index:-1;pointer-events:none;background:var(--c1);top:-18vmax;left:-14vmax;animation:drift 14s ease-in-out infinite alternate}
+.blob.b{background:var(--c2);top:auto;left:auto;right:-16vmax;bottom:-14vmax;animation-duration:19s}
+.blob.c{background:var(--c4);width:30vmax;height:30vmax;top:35%;left:65%;animation-duration:23s}
+body{isolation:isolate}
+@keyframes drift{to{transform:translate(9vmax,7vmax) scale(1.2)}}
+h1{background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3),var(--c5),var(--c1));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 7s linear infinite}
+@keyframes flow{to{background-position:-300% 0}}
+.flow{display:flex;align-items:center;gap:8px;margin-top:30px;font:600 .8rem var(--mono)}
+.flow span{border:2px solid var(--c1);color:var(--c1);background:var(--panel);border-radius:8px;padding:8px 10px}
+.flow span:nth-of-type(2){border-color:var(--c2);color:var(--c2)}
+.flow span:nth-of-type(3){border-color:var(--c4);color:var(--c4)}
+.flow i{flex:1;height:2px;background:var(--line);position:relative;min-width:16px}
+.flow i::after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;top:-4px;left:0;background:var(--c3);box-shadow:0 0 12px var(--c3);animation:packet 1.8s ease-in-out infinite alternate}
+.flow i:nth-of-type(2)::after{animation-delay:.9s;background:var(--c5);box-shadow:0 0 12px var(--c5)}
+@keyframes packet{to{left:calc(100% - 10px)}}
+section{--c:var(--c1);background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:14px;padding:24px;margin-bottom:22px;transition:transform .25s,box-shadow .25s;animation:rise .7s ease-out backwards}
+section:hover{transform:translateY(-4px);box-shadow:0 14px 34px color-mix(in srgb,var(--c) 28%,transparent)}
+section:nth-of-type(2){--c:var(--c2);animation-delay:.1s}section:nth-of-type(3){--c:var(--c3);animation-delay:.2s}section:nth-of-type(4){--c:var(--c4);animation-delay:.3s}section:nth-of-type(5){--c:var(--c5);animation-delay:.4s}section:nth-of-type(6){--c:var(--c2);animation-delay:.5s}
+@keyframes rise{from{transform:translateY(28px)}}
+section .ep,section .ep b,h3,dt{color:var(--c)}
+li{border:2px solid var(--c1);color:var(--c1);font-weight:600;transition:transform .2s}
+li:hover{transform:scale(1.12) rotate(-3deg)}
+li:nth-child(5n+2){border-color:var(--c2);color:var(--c2)}li:nth-child(5n+3){border-color:var(--c3);color:var(--c3)}li:nth-child(5n+4){border-color:var(--c4);color:var(--c4)}li:nth-child(5n){border-color:var(--c5);color:var(--c5)}
+a.btn{border:0;background:linear-gradient(90deg,var(--c1),var(--c2));transition:transform .2s}
+a.btn:hover{transform:scale(1.06)}
+/* layout and hover */
+main{max-width:1040px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-content:start}
+header{grid-column:1/-1;text-align:center;padding-bottom:18px}
+header .links,header .flow{justify-content:center}
+header .flow{max-width:520px;margin-inline:auto}
+section{margin:0;min-width:0;position:relative;overflow:hidden}
+section:nth-of-type(1){grid-column:1/-1;order:1}
+section:nth-of-type(2){order:2}
+section:nth-of-type(5){order:3}
+section:nth-of-type(3){grid-column:1/-1;order:4}
+section:nth-of-type(4){order:5}
+section:nth-of-type(6){order:6}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.projects article{border:2px solid var(--line);border-radius:12px;padding:0 18px 16px;min-width:0;transition:transform .3s,border-color .3s,background .3s}
+.projects article:hover{transform:translateY(-4px) scale(1.015);border-color:var(--c);background:color-mix(in srgb,var(--c) 8%,transparent)}
+section::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,color-mix(in srgb,var(--c) 22%,transparent) 50%,transparent 65%);transform:translateX(-101%)}
+section:hover::after{transform:translateX(101%);transition:transform .8s ease}
+section:hover{transform:translateY(-6px);border-color:var(--c);box-shadow:0 18px 40px color-mix(in srgb,var(--c) 34%,transparent)}
+section h2,section .ep{transition:transform .3s,color .3s}
+section:hover h2{transform:translateX(8px);color:var(--c)}
+section:hover .ep{transform:translateX(8px)}
+section:hover li{animation:hop .5s ease}
+li:nth-child(2){animation-delay:.05s!important}li:nth-child(3){animation-delay:.1s!important}li:nth-child(4){animation-delay:.15s!important}li:nth-child(5){animation-delay:.2s!important}li:nth-child(6){animation-delay:.25s!important}li:nth-child(7){animation-delay:.3s!important}
+@keyframes hop{50%{transform:translateY(-9px)}}
+@media (max-width:700px){main{grid-template-columns:minmax(0,1fr)}main>section{grid-column:1/-1}}
+.term{max-width:620px;margin:30px auto 0;text-align:left;background:#10152a;border-radius:14px;padding:16px;border:2px solid var(--c1);box-shadow:0 16px 40px color-mix(in srgb,var(--c1) 30%,transparent)}
+.hint{margin:0 0 10px;color:#fff;font-weight:600}
+.reqs{display:flex;flex-wrap:wrap;gap:8px}
+.reqs button{font:600 .8rem var(--mono);color:#9fd0ff;border-color:#41518a;padding:8px 12px}
+.reqs button:hover{background:#1e2748}
+.reqs .hire{background:linear-gradient(90deg,#5b3df5,#d6246e);color:#fff;border:0;animation:pulse 1.8s ease-out infinite}
+.reqs .hire:hover{background:linear-gradient(90deg,#d6246e,#5b3df5)}
+@keyframes pulse{from{box-shadow:0 0 0 0 rgba(214,36,110,.8)}to{box-shadow:0 0 0 14px rgba(214,36,110,0)}}
+.term pre{margin:12px 0 0;min-height:11.5em;white-space:pre-wrap;overflow-wrap:anywhere;font:400 .85rem/1.6 var(--mono);color:#7df0c4}
+.confetti{position:fixed;top:-12px;width:9px;height:14px;z-index:20;pointer-events:none;animation:fall 2.6s ease-in forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<div class="blob"></div><div class="blob b"></div><div class="blob c"></div>
+<main>
+<header>
+<span class="ep"><b>200 OK</b>open to backend development roles</span>
+<h1>Habiballah Awwad</h1>
+<p class="role">Backend Developer · C# and .NET</p>
+<div class="links"><a class="btn" href="https://linkedin.com/in/habiballah-awwad-68b8303a3" target="_blank" rel="noopener">View LinkedIn</a></div>
+<div class="flow" aria-label="A request travels from client to API to database"><span>Client</span><i></i><span>API</span><i></i><span>Database</span></div>
+<div class="term">
+<p class="hint">Recruiter? Send me a request.</p>
+<div class="reqs"><button type="button" data-r="who">GET /who-am-i</button><button type="button" data-r="why">GET /why-me</button><button type="button" data-r="hire" class="hire">POST /hire</button></div>
+<pre id="out" aria-live="polite">// Press a button. The response appears here.</pre>
+</div>
+</header>
+<section><span class="ep"><b>GET</b>/about</span><h2>About me</h2>
+<p>I'm a motivated fresh graduate with a degree in Computer Information Systems, working mainly in C# and .NET. I learn fast, and I'm looking for a backend role where I can build reliable applications, grow professionally and contribute to a development team.</p></section>
+<section><span class="ep"><b>GET</b>/experience</span><h2>.NET Backend Intern</h2>
+<p>I trained for 3 months as a .NET backend intern at <strong>Leading Point Software</strong>.</p></section>
+<section><span class="ep"><b>GET</b>/projects</span><h2>Projects</h2>
+<div class="projects"><article><h3>FitZone · gym management API (C#, .NET)</h3>
+<p>A backend for running a gym. Its request and response contracts cover:</p>
+<dl>
+<dt>Members</dt><dd>Register a member, search members, and view a member's details with their active membership.</dd>
+<dt>Plans</dt><dd>Create plans with a code, name, monthly price and monthly visit limit.</dd>
+<dt>Memberships</dt><dd>Assign a plan to a member from a start date, returned with its end date and status.</dd>
+<dt>Visits</dt><dd>Check members in and out, recording both times.</dd>
+</dl>
+<p>Requests and responses have their own classes, and each response carries only the fields its view needs.</p>
+</article><article><h3>JO-Uni Guide · backend <small>in progress</small></h3>
+<p>A platform meant to bring information about Jordanian universities into one place, so students and parents can explore and compare their options. I'm building the whole backend myself with the help of Claude, an AI assistant. There is no front end yet.</p>
+<dl>
+<dt>Planned for visitors</dt><dd>Browsing and searching universities, faculties, departments and courses, a chatbot, and inquiries to universities.</dd>
+<dt>Planned for admins</dt><dd>Adding, editing and deleting university, faculty, department and course records.</dd>
+</dl></article></div></section>
+<section><span class="ep"><b>GET</b>/skills</span><h2>Skills</h2>
+<ul><li>C#</li><li>.NET</li><li>APIs</li><li>SQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul></section>
+<section><span class="ep"><b>GET</b>/education</span><h2>Al-Balqa Applied University</h2>
+<p>Degree in Computer Information Systems.</p></section>
+<section><span class="ep"><b>GET</b>/contact</span><h2>Get in touch</h2>
+<p>Call me or message me on LinkedIn.</p>
+<p>Phone: <a href="tel:+962795148097" style="color:var(--c);font-weight:600;white-space:nowrap">+962 79 514 8097</a></p>
+<p class="url" id="u">linkedin.com/in/habiballah-awwad-68b8303a3</p>
+<button id="c" type="button">Copy link</button></section>
+</main>
+<script>
+const c=document.getElementById('c'),u=document.getElementById('u');
+const out=document.getElementById('out'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const replies={
+who:'200 OK\n{\n  "name": "Habiballah Awwad",\n  "role": "Backend Developer",\n  "stack": ["C#", ".NET", "SQL", "APIs"]\n}',
+why:'200 OK\n{\n  "internship": "3 months at Leading Point Software",\n  "building": ["FitZone", "JO-Uni Guide"],\n  "learns": "fast"\n}',
+hire:'201 Created\n{\n  "message": "Great choice! Let\'s talk.",\n  "phone": "+962 79 514 8097",\n  "linkedin": "in/habiballah-awwad-68b8303a3"\n}'};
+let timer;
+document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{
+const t=replies[b.dataset.r];clearInterval(timer);
+if(still){out.textContent=t;return}
+let i=0;timer=setInterval(()=>{out.textContent=t.slice(0,i+=3);if(i>=t.length)clearInterval(timer)},18);
+if(b.dataset.r==='hire')for(let k=0;k<70;k++){const s=document.createElement('i');s.className='confetti';
+s.style.left=Math.random()*100+'vw';s.style.background=['#5b3df5','#d6246e','#ffac5c','#4fe0bd','#62c4ff'][k%5];
+s.style.animationDelay=Math.random()*.7+'s';document.body.append(s);setTimeout(()=>s.remove(),3600)}
+});
+c.onclick=()=>{const sel=()=>{getSelection().selectAllChildren(u);c.textContent='Selected, copy it now'};
+navigator.clipboard?navigator.clipboard.writeText('https://'+u.textContent).then(()=>c.textContent='Copied',sel):sel()};
+</script>
